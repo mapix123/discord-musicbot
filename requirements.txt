@@ -1,0 +1,11 @@
+discord.py
+youtube-dl
+python-dotenv
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+
+Runtime: python39
+
+# MOST OF THE CODE OF THIS FILE WAS INSPIRED BY KURUSAKI_VOICE, he or she is very sigma
+# GO TO HEROKU AND MAKE AN ACCOUNT. GO TO SETTINGS AND ADD BUILDPACK. Then figure it out urself cause i dont want to
